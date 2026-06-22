@@ -1,0 +1,3 @@
+export default function AdminLoginPage() {
+  return <main className="flex min-h-screen items-center justify-center bg-stone-100 px-6"><section className="w-full max-w-md rounded-2xl bg-white p-8 shadow-sm"><h1 className="text-3xl font-bold">Acceso administrativo</h1><p className="mt-2 text-stone-600">TODO: implementar autenticación segura para operadores internos.</p><form className="mt-6 space-y-4"><input className="w-full rounded-xl border px-4 py-3" placeholder="correo@dpzamora.mx" type="email" /><input className="w-full rounded-xl border px-4 py-3" placeholder="Contraseña" type="password" /><button className="w-full rounded-xl bg-emerald-700 px-4 py-3 font-semibold text-white" type="button">Entrar al panel</button></form></section></main>;
+}
